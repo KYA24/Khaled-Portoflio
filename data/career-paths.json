@@ -1,5 +1,26 @@
 [
   {
+    "id": "business-analysis-products",
+    "icon": "BA",
+    "title": {
+      "ar": "تحليل الأعمال والمنتجات",
+      "en": "Business Analysis & Digital Products"
+    },
+    "description": {
+      "ar": "تحليل المتطلبات والعمليات ورحلات المستخدم وتحويلها إلى مخرجات قابلة للاختبار والتسليم.",
+      "en": "Turn requirements, processes and user journeys into testable deliverables."
+    },
+    "summary": {
+      "ar": "متطلبات، عمليات، وتسليم منتجات.",
+      "en": "Requirements, workflows and product delivery."
+    },
+    "skills": ["systems-analysis", "product-delivery", "erp-workflows", "ux"],
+    "certificates": ["google-ux-bootcamp", "powerbi-data-analysis"],
+    "projects": ["mathala", "alzad", "fast-alzad-erp", "leap-team-planner"],
+    "achievements": ["alzad-graduation"],
+    "directWorks": []
+  },
+  {
     "id": "project-management",
     "icon": "PM",
     "title": {
@@ -15,13 +36,8 @@
       "en": "Planning, teams, delivery."
     },
     "skills": ["project-management", "systems-analysis", "leadership", "automation"],
-    "certificates": [
-      "capm-certified-assistant",
-      "strategic-planning-smes",
-      "monshaat-pre-incubation",
-      "consulting-championship-2025"
-    ],
-    "projects": ["alzad", "halla", "aitask"],
+    "certificates": ["capm-certified-assistant", "strategic-planning-smes", "monshaat-pre-incubation", "consulting-championship-2025"],
+    "projects": ["mathala", "leap-team-planner", "fast-alzad-erp", "alzad", "halla", "aitask"],
     "achievements": ["linkedin-activity-7447724603549896704", "halla-codelab", "futech-leadership-award"],
     "directWorks": [
       {
@@ -211,7 +227,7 @@
     },
     "skills": ["web-frontend", "ux", "systems-analysis"],
     "certificates": ["bootstrap-web-interfaces", "framer-tool", "intro-sql", "google-ux-course"],
-    "projects": ["barbershop", "alzad", "halla"],
+    "projects": ["leap-team-planner", "mathala", "barbershop", "alzad", "halla"],
     "achievements": [],
     "directWorks": [
       {
@@ -268,13 +284,8 @@
       "en": "Apps and smart automation."
     },
     "skills": ["flutter", "python", "ai", "automation"],
-    "certificates": [
-      "flutter-dart-bootcamp-kau",
-      "flutter-certificate-1",
-      "chatgpt-content-creator",
-      "mastering-ai-chatgpt"
-    ],
-    "projects": ["alzad", "mihbara", "halla"],
+    "certificates": ["flutter-dart-bootcamp-kau", "flutter-certificate-1", "chatgpt-content-creator", "mastering-ai-chatgpt"],
+    "projects": ["openclaw-workspace", "shahidati", "aitask", "futech-meeting", "alzad", "mihbara", "halla"],
     "achievements": ["alzad-graduation", "mihbara-culture"],
     "directWorks": [
       {

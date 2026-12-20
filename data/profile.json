@@ -4,12 +4,12 @@
     "en": "Khaled Alateeq"
   },
   "role": {
-    "ar": "مصمم منتج · مطور تطبيقات · مدير مشاريع",
-    "en": "Product Designer · App Developer · Project Manager"
+    "ar": "تحليل أعمال وأنظمة · منتجات رقمية · أتمتة",
+    "en": "Business & Systems Analysis · Digital Products · Automation"
   },
   "bio": {
-    "ar": "مهتم في إدارة المشاريع وريادة الأعمال، وتحويل الأفكار إلى خطط واضحة ومخرجات عملية. أعمل على تطوير المواقع والتطبيقات والأدوات الرقمية، مع اهتمام بتوظيف أدوات الذكاء الاصطناعي في الأعمال وأتمتة العمليات. لدي خبرة في القيادة وتنظيم العمل وتقسيم المهام ومتابعة التنفيذ، وهذه الجوانب موثقة في هذا البورتفوليو من خلال المشاريع والإنجازات والشهادات.",
-    "en": "Interested in project management and entrepreneurship, and in turning ideas into clear plans and practical outcomes. I build websites, applications, and digital tools, with a focus on using AI tools in business and automating processes. I also have experience in leadership, work organization, task breakdown, and execution follow-up, all documented in this portfolio through projects, achievements, and certificates."
+    "ar": "خريج بكالوريوس نظم المعلومات الحاسوبية من جامعة الملك فيصل. أحلّل احتياجات المستخدمين والفرق وأحوّلها إلى متطلبات وسير عمل وأدوات قابلة للاختبار، وأربط الأنظمة وأؤتمت العمليات حيث يفيد ذلك.",
+    "en": "Computer Information Systems graduate from King Faisal University. I turn user and team needs into requirements, workflows and testable tools, and integrate systems and automate processes where it helps."
   },
   "email": "",
   "phone": "",
@@ -20,25 +20,46 @@
   },
   "stats": [
     {
-      "value": "6+",
+      "value": "11",
       "label": {
-        "ar": "مشاريع منجزة",
-        "en": "Completed Projects"
+        "ar": "مشروع في البورتفوليو",
+        "en": "Portfolio projects"
       }
     },
     {
-      "value": "12+",
+      "value": "35",
       "label": {
-        "ar": "شهادة ومعسكر",
-        "en": "Certificates"
+        "ar": "شهادة ودورة ومشاركة",
+        "en": "Certificates and training entries"
       }
     },
     {
-      "value": "7+",
+      "value": "6",
       "label": {
-        "ar": "تجارب قيادية",
-        "en": "Leadership Roles"
+        "ar": "تجارب قيادية وتطوعية",
+        "en": "Leadership and volunteer roles"
       }
     }
-  ]
+  ],
+  "experience": [
+    {
+      "title": {
+        "ar": "متدرب تعاوني — نظم المعلومات",
+        "en": "Information Systems Co-op Trainee"
+      },
+      "organization": {
+        "ar": "مكنة ستيج",
+        "en": "Makna Stage"
+      },
+      "period": {
+        "ar": "من يوليو 2026",
+        "en": "Since July 2026"
+      },
+      "description": {
+        "ar": "حللت احتياجات الفريق وطوّرت سير عمل يربط المشاريع والمهام والمواعيد. ساهمت في تكامل أدوات الذكاء الاصطناعي والتحقق من سير العمل وتوثيق الاستخدام.",
+        "en": "Analyzed team needs and developed workflows connecting projects, tasks and schedules. Contributed to AI integration, workflow testing and user documentation."
+      }
+    }
+  ],
+  "highlights": ["Requirements Analysis", "Process Mapping", "Product Delivery", "BPMN", "Data Modeling", "Workflow Testing", "Documentation", "ERP Analysis", "API Integration", "Python", "AI Agents", "OCR", "Stakeholder Coordination", "Teamwork"]
 }

@@ -15,6 +15,12 @@ async function renderHome() {
     document.querySelector("[data-home-role]").textContent = t(profile.role);
     document.querySelector("[data-home-bio]").textContent = t(profile.bio);
 
+    document.querySelector("[data-home-experience]").innerHTML = (profile.experience || []).map((entry) => `
+      <article class="achievement-card">
+        <h3 class="pt">${escapeHTML(t(entry.title))}</h3>
+        <div class="ps">${escapeHTML(t(entry.organization))} · ${escapeHTML(t(entry.period))}</div>
+        <p class="pd">${escapeHTML(t(entry.description))}</p>
+      </article>`).join("");
     document.querySelector("[data-home-stats]").innerHTML = (profile.stats || []).map((stat) => `
       <div class="st"><span class="stn">${escapeHTML(stat.value)}</span><div class="stl">${escapeHTML(t(stat.label))}</div></div>`).join("");
 
@@ -81,7 +87,7 @@ async function renderHome() {
 
     document.querySelector("[data-featured-projects]").innerHTML = sortProjectsForDisplay(projects.filter((project) => project.featured)).slice(0, 3).map((project) => projectCard(project, skills)).join("");
 
-    const homeSkills = skills.flatMap((skill) => skill.items || []).slice(0, 18);
+    const homeSkills = (profile.highlights || skills.flatMap((skill) => skill.items || [])).slice(0, 18);
     document.querySelector("[data-home-skills]").innerHTML = homeSkills.map((item) => `<span class="hsc"><span class="hsc-dot"></span>${escapeHTML(item)}</span>`).join("");
 
     document.querySelector("[data-home-certificates]").innerHTML = certificates.slice(0, 5).map((certificate) => `

@@ -5,19 +5,19 @@
     "category": "practical",
     "featured": true,
     "icon": "🏗",
-    "year": "2025",
+    "year": "2026",
     "status": "completed",
     "title": {
       "ar": "الزاد",
       "en": "Al-Zad"
     },
     "subtitle": {
-      "ar": "مشروع التخرج · 2025",
-      "en": "Graduation Project · 2025"
+      "ar": "مشروع تخرج جماعي · 2026",
+      "en": "Team Capstone · 2026"
     },
     "description": {
-      "ar": "تطبيق متعدد المنصات لعدة فئات مستخدمين.",
-      "en": "Cross-platform app for multiple user types."
+      "ar": "تحليل متطلبات ونمذجة بيانات لتطبيق تسوق ذكي.",
+      "en": "Requirements analysis and data modeling for a smart-shopping app."
     },
     "image": "assets/images/projects/alzad.jpg",
     "imageAlt": {
@@ -25,21 +25,29 @@
       "en": "Al-Zad team during the graduation project presentation"
     },
     "longDescription": {
-      "ar": "مشروع تخرج متكامل على iOS وAndroid مع خلفية Laravel وذكاء اصطناعي. أجريت دراسة جدوى كاملة، حللت الأنظمة، صممت بـ Figma، وطورت بـ Flutter.",
-      "en": "Full graduation project on iOS and Android with Laravel backend and AI integration. Conducted feasibility study, systems analysis, designed with Figma, and built with Flutter."
+      "ar": "مشروع تخرج جماعي لتطبيق تسوق ذكي. ركزت مساهمتي على تحليل المتطلبات والأنظمة، وتقييم الجدوى، ونمذجة البيانات، والمساهمة في توثيق المشروع.",
+      "en": "A team capstone for a smart-shopping app. I contributed requirements and systems analysis, feasibility assessment, data modeling and project documentation."
     },
     "roles": {
-      "ar": ["محلل أنظمة", "مصمم UX/UI", "مطور Flutter", "دراسة جدوى", "مدير مشروع"],
-      "en": ["Systems Analyst", "UX/UI Designer", "Flutter Developer", "Feasibility Study", "Project Manager"]
+      "ar": ["تحليل المتطلبات والأنظمة", "تقييم الجدوى", "نمذجة البيانات والمساهمة في التوثيق"],
+      "en": ["Requirements and systems analysis", "Feasibility assessment", "Data modeling and documentation"]
     },
-    "skills": ["flutter", "systems-analysis", "ux", "ai", "project-management"],
+    "skills": ["systems-analysis", "product-delivery"],
     "certificates": ["google-ux-bootcamp", "flutter-dart-bootcamp-kau", "google-ux-course", "ux-mindset-practice", "flutter-certificate-1", "intro-sql", "capm-certified-assistant"],
     "links": {
       "demo": "",
       "github": "",
       "caseStudy": ""
     },
-    "badges": []
+    "badges": [
+      {
+        "type": "featured",
+        "label": {
+          "ar": "مشروع تخرج",
+          "en": "Capstone"
+        }
+      }
+    ]
   },
   {
     "id": "halla",
@@ -95,7 +103,7 @@
     "id": "mihbara",
     "type": "project",
     "category": "achievement",
-    "featured": true,
+    "featured": false,
     "icon": "✦",
     "year": "2024",
     "status": "completed",
@@ -145,12 +153,12 @@
     "id": "shahidati",
     "type": "project",
     "category": "practical",
-    "featured": false,
+    "featured": true,
     "icon": "◎",
     "year": "2025",
     "status": "completed",
     "title": {
-      "ar": "شهادتي",
+      "ar": "شهاداتي",
       "en": "Shahidati"
     },
     "subtitle": {
@@ -158,18 +166,18 @@
       "en": "Python Tool · 2025"
     },
     "description": {
-      "ar": "OCR + LLM لاستخراج بيانات الشهادات من PDF والصور.",
-      "en": "OCR + LLM to extract certificate data from PDFs/images."
+      "ar": "استخراج بيانات الشهادات من PDF والصور ومراجعتها في واجهة ويب.",
+      "en": "Extracts certificate data from PDFs and images for review in a web interface."
     },
     "longDescription": {
-      "ar": "أداة مفتوحة المصدر بـ Python تعتمد OCR ونموذج Gemma. صممت منطق التحليل وهيكل المخرجات وواجهة CLI.",
-      "en": "Open source Python tool using OCR and Gemma via Ollama. Designed parsing logic, output schema, and CLI interface."
+      "ar": "بنيت سير عمل بـPython يجمع التعرّف الضوئي على الحروف ونموذجًا لغويًا لاستخراج حقول الشهادات. تتيح واجهة Streamlit رفع الملفات ومراجعة النتائج قبل استخدامها.",
+      "en": "I built a Python workflow combining OCR and a language model to extract certificate fields. The Streamlit interface allows users to upload files and review the extracted data before use."
     },
     "roles": {
-      "ar": ["مطور Python", "مهندس AI", "Open Source", "مدير مشروع"],
-      "en": ["Python Developer", "AI Engineer", "Open Source", "Project Manager"]
+      "ar": ["تطوير سير الاستخراج", "بناء واجهة الرفع والمراجعة"],
+      "en": ["Developed the extraction workflow", "Built the upload and review interface"]
     },
-    "skills": ["python", "ai", "project-management"],
+    "skills": ["python", "ai", "automation"],
     "certificates": ["chatgpt-content-creator", "mastering-ai-chatgpt"],
     "links": {
       "demo": "",
@@ -234,35 +242,195 @@
     "category": "practical",
     "featured": false,
     "icon": "⚙",
-    "year": "2025",
+    "year": "2025–2026",
     "status": "completed",
     "title": {
       "ar": "AI Task Management",
       "en": "AI Task Management"
     },
     "subtitle": {
-      "ar": "أتمتة ذكية · 2025",
-      "en": "Smart Automation · 2025"
+      "ar": "أتمتة سير عمل شخصي · 2025–2026",
+      "en": "Personal Workflow Automation · 2025–2026"
     },
     "description": {
-      "ar": "Notion + Telegram Bot + صوت + NLP. إدارة مهام تلقائية.",
-      "en": "Notion + Telegram Bot + voice + NLP auto-entry."
+      "ar": "تحويل الطلبات النصية والصوتية إلى مهام منظمة.",
+      "en": "Turns text and voice requests into structured tasks."
     },
     "longDescription": {
-      "ar": "قاعدة بيانات Notion منظمة مع Telegram Bot وElevenLabs للصوت وCloudflare وطبقة NLP للإدخال التلقائي.",
-      "en": "Structured Notion database + Telegram Bot + ElevenLabs voice + Cloudflare + NLP layer for automatic data entry."
+      "ar": "ربطت Telegram وNotion ومدخلًا صوتيًا لتنظيم الطلبات في مهام لها حالة وأولوية وموعد. هذا مشروع أتمتة شخصي مستقل عن مساحة OpenClaw.",
+      "en": "I connected Telegram, Notion and voice input to organize requests into tasks with status, priority and a due date. This personal automation project is separate from my OpenClaw workspace."
     },
     "roles": {
-      "ar": ["مهندس الأنظمة", "مطور Automation", "تكامل AI", "مدير مشروع"],
-      "en": ["Systems Engineer", "Automation Dev", "AI Integration", "Project Manager"]
+      "ar": ["تصميم نموذج بيانات المهام", "ربط قنوات الإدخال بقائمة المهام"],
+      "en": ["Designed the task data model", "Connected input channels to the task list"]
     },
-    "skills": ["python", "ai", "automation", "systems-analysis", "project-management"],
+    "skills": ["automation", "ai", "systems-analysis", "api-integration"],
     "certificates": ["chatgpt-content-creator", "mastering-ai-chatgpt", "intro-sql", "capm-certified-assistant"],
     "links": {
       "demo": "",
       "github": "",
       "caseStudy": ""
     },
+    "badges": []
+  },
+  {
+    "id": "mathala",
+    "type": "project",
+    "category": "practical",
+    "featured": true,
+    "icon": "☂",
+    "year": "2025–2026",
+    "status": "completed",
+    "title": {
+      "ar": "مظلة",
+      "en": "Mathala"
+    },
+    "subtitle": {
+      "ar": "منصة خدمات طلابية · 2025–2026",
+      "en": "Student Services Platform · 2025–2026"
+    },
+    "description": {
+      "ar": "تحليل المتطلبات ورحلات المستخدم وتنسيق الاختبار والإطلاق.",
+      "en": "Requirements, user journeys, testing coordination and launch support."
+    },
+    "longDescription": {
+      "ar": "حددت متطلبات المنصة ورحلات المستخدم، ونسّقت التصميم والتطوير والاختبار والتعريف بالاستخدام حتى التدشين.",
+      "en": "I defined platform requirements and user journeys, and coordinated design, development, testing and user guidance through launch."
+    },
+    "roles": {
+      "ar": ["تحديد المتطلبات والرحلات", "تنسيق التسليم والاختبار"],
+      "en": ["Defined requirements and journeys", "Coordinated delivery and testing"]
+    },
+    "skills": ["systems-analysis", "product-delivery", "ux", "project-management"],
+    "certificates": [],
+    "badges": []
+  },
+  {
+    "id": "openclaw-workspace",
+    "type": "project",
+    "category": "practical",
+    "featured": true,
+    "icon": "✦",
+    "year": "2026",
+    "status": "ongoing",
+    "title": {
+      "ar": "مساحة OpenClaw الشخصية",
+      "en": "Personal OpenClaw Workspace"
+    },
+    "subtitle": {
+      "ar": "وكلاء ذكاء اصطناعي · مشروع شخصي",
+      "en": "AI Agents · Personal Project"
+    },
+    "description": {
+      "ar": "سير عمل قابل لإعادة الاستخدام للتوثيق والعمل عبر المتصفح.",
+      "en": "Reusable workflows for documentation and browser-based tasks."
+    },
+    "longDescription": {
+      "ar": "خصصت مساحة عمل متعددة الوكلاء لمهام البحث والتنفيذ والتوثيق، وطوّرت إرشادات قابلة لإعادة الاستخدام، منها مسار لإعداد أدلة استخدام مصوّرة.",
+      "en": "I configured a multi-agent workspace for research, execution and documentation, and authored reusable guidance including a workflow for illustrated software guides."
+    },
+    "roles": {
+      "ar": ["تهيئة مساحة العمل", "تأليف إرشادات قابلة لإعادة الاستخدام"],
+      "en": ["Configured the workspace", "Authored reusable workflow guidance"]
+    },
+    "skills": ["ai", "automation", "api-integration"],
+    "certificates": [],
+    "badges": []
+  },
+  {
+    "id": "fast-alzad-erp",
+    "type": "project",
+    "category": "practical",
+    "featured": true,
+    "icon": "▤",
+    "year": "2026",
+    "status": "completed",
+    "title": {
+      "ar": "Fast AL-ZAD — تخطيط ERP",
+      "en": "Fast AL-ZAD — ERP Planning"
+    },
+    "subtitle": {
+      "ar": "دراسة أكاديمية جماعية · 2026",
+      "en": "Team Academic Case Study · 2026"
+    },
+    "description": {
+      "ar": "تصميم تحول ERP لحالة لوجستية افتراضية.",
+      "en": "ERP transformation design for a hypothetical logistics case."
+    },
+    "longDescription": {
+      "ar": "شاركت في تصميم خطة تحول باستخدام Odoo لحالة أكاديمية، شملت العمليات المترابطة للمبيعات والمشتريات والمخزون والمالية والموارد البشرية، ونمذجة BPMN وخطة التنفيذ. ليست عملية نشر فعلية، وهي منفصلة عن مشروع تخرج الزاد.",
+      "en": "I co-authored an Odoo transformation plan for an academic case, covering linked sales, procurement, inventory, finance and HR workflows, BPMN models and implementation planning. This was not a live deployment and is separate from the Al-Zad capstone."
+    },
+    "roles": {
+      "ar": ["نمذجة العمليات", "المساهمة في تخطيط التحول"],
+      "en": ["Modeled business processes", "Contributed to transformation planning"]
+    },
+    "skills": ["systems-analysis", "erp-workflows", "project-management"],
+    "certificates": [],
+    "badges": []
+  },
+  {
+    "id": "leap-team-planner",
+    "type": "project",
+    "category": "practical",
+    "featured": false,
+    "icon": "↗",
+    "year": "2026",
+    "status": "completed",
+    "title": {
+      "ar": "مخطط فريق LEAP",
+      "en": "LEAP Team Planner"
+    },
+    "subtitle": {
+      "ar": "أداة تعاون لفريق من ثلاثة · 2026",
+      "en": "Collaboration Tool for a Three-Person Team · 2026"
+    },
+    "description": {
+      "ar": "تحويل قائمة جهات إلى مخطط مشترك للزيارات ومتابعة التقدم.",
+      "en": "Turns an organization list into a shared visit and progress planner."
+    },
+    "longDescription": {
+      "ar": "حوّلت قائمة أعدها زميل إلى تطبيق ويب مشترك يدعم توزيع الزيارات على الأيام وتسجيل الملاحظات ومتابعة التقدم. زار الفريق أو تواصل مع 169 جهة خلال أربعة أيام؛ هذا رقم الفريق لا أثر منسوب للأداة وحدها.",
+      "en": "I turned a colleague’s organization list into a shared web app for day allocation, notes and progress tracking. The team visited or contacted 169 organizations over four days; this is a team result, not a measured effect of the tool."
+    },
+    "roles": {
+      "ar": ["تطوير التطبيق المشترك", "إضافة التخطيط والملاحظات والمتابعة"],
+      "en": ["Built the shared app", "Added planning, notes and progress tracking"]
+    },
+    "skills": ["web-frontend", "product-delivery", "project-management"],
+    "certificates": [],
+    "badges": []
+  },
+  {
+    "id": "futech-meeting",
+    "type": "project",
+    "category": "practical",
+    "featured": false,
+    "icon": "◉",
+    "year": "2026",
+    "status": "prototype",
+    "title": {
+      "ar": "FuTech Meeting",
+      "en": "FuTech Meeting"
+    },
+    "subtitle": {
+      "ar": "نموذج أولي لمساعد اجتماعات صوتي · 2026",
+      "en": "Voice Meeting Assistant Prototype · 2026"
+    },
+    "description": {
+      "ar": "تجربة محادثة صوتية ثنائية الاتجاه في Google Meet.",
+      "en": "Two-way spoken interaction tested in Google Meet."
+    },
+    "longDescription": {
+      "ar": "طوّرت نموذجًا أوليًا يشارك في محادثة صوتية داخل Google Meet. تحققت من التبادل الصوتي في تجربة مضبوطة، وليس كنشر إنتاجي.",
+      "en": "I developed a prototype for real-time spoken interaction in Google Meet and demonstrated two-way conversation in a controlled test, not a production deployment."
+    },
+    "roles": {
+      "ar": ["بناء النموذج الأولي", "اختبار المحادثة الصوتية"],
+      "en": ["Built the prototype", "Tested spoken interaction"]
+    },
+    "skills": ["ai", "automation", "api-integration"],
+    "certificates": [],
     "badges": []
   }
 ]

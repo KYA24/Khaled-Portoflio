@@ -7,8 +7,8 @@
       "en": "UX/UI Design"
     },
     "description": {
-      "ar": "تصميم واجهات وتجربة مستخدم موثقة بمشاريع حقيقية وصلت للمستخدم الفعلي.",
-      "en": "Interface and UX design backed by real projects that reached actual users."
+      "ar": "تصميم رحلات مستخدم وواجهات ونماذج أولية، مع تمييز نماذج التصميم عن المنصات المدشّنة.",
+      "en": "User journeys, interface design and prototyping across concept and launched projects."
     },
     "items": ["Figma", "Framer", "Bootstrap", "Design Thinking", "Prototyping"]
   },
@@ -29,14 +29,14 @@
     "id": "ai",
     "icon": "🤖",
     "name": {
-      "ar": "AI Integration",
+      "ar": "تكامل الذكاء الاصطناعي",
       "en": "AI Integration"
     },
     "description": {
-      "ar": "دمج نماذج LLM في أنظمة حقيقية: شهادتي وAI Task Management.",
-      "en": "Integrating LLM models into real systems: Shahidati and AI Task Management."
+      "ar": "تكامل نماذج لغوية وأدوات استخلاص ومساعدين للاستخدام العملي.",
+      "en": "Language-model integration, extraction workflows and practical assistants."
     },
-    "items": ["LLM", "OCR", "Gemma", "ElevenLabs"]
+    "items": ["LLM Integration", "AI Agents", "OCR", "Voice AI"]
   },
   {
     "id": "automation",
@@ -68,14 +68,14 @@
     "id": "systems-analysis",
     "icon": "🗄",
     "name": {
-      "ar": "Databases & Systems Analysis",
-      "en": "Databases & Systems Analysis"
+      "ar": "تحليل الأعمال والأنظمة",
+      "en": "Business & Systems Analysis"
     },
     "description": {
-      "ar": "تصميم قواعد بيانات علائقية وتحليل الأنظمة. موثق في مشروع الزاد.",
-      "en": "Relational DB design and systems analysis. Backed by Al-Zad."
+      "ar": "تحويل احتياج المستخدم والفريق إلى متطلبات ورحلات ونماذج بيانات وعمليات واضحة.",
+      "en": "Translate user and team needs into requirements, journeys, data models and workflows."
     },
-    "items": ["SQL", "Laravel", "Notion", "PHP MyAdmin"]
+    "items": ["Requirements Analysis", "Process Mapping", "Data Modeling", "BPMN", "Feasibility Analysis"]
   },
   {
     "id": "data-analysis",
@@ -85,8 +85,8 @@
       "en": "Data Analysis"
     },
     "description": {
-      "ar": "تحليل البيانات بـ Power BI وSQL. شهادات معتمدة ومعسكر تطبيقي.",
-      "en": "Data analysis with Power BI and SQL. Certified with practical bootcamp."
+      "ar": "تهيئة البيانات ونمذجتها، مع تدريب على SQL وPower BI لعرض النتائج.",
+      "en": "Data preparation and modeling, with SQL and Power BI training for reporting."
     },
     "items": ["Power BI", "SQL", "Excel", "Streamlit"]
   },
@@ -128,5 +128,44 @@
       "en": "Leading student teams, hackathon projects, and club initiatives."
     },
     "items": ["Team Coordination", "Pitching", "Workshops"]
+  },
+  {
+    "id": "product-delivery",
+    "icon": "◈",
+    "name": {
+      "ar": "تطوير المنتجات الرقمية",
+      "en": "Digital Product Delivery"
+    },
+    "description": {
+      "ar": "تحديد الاحتياج وتنسيق التصميم والتطوير والاختبار والتسليم.",
+      "en": "Define needs and coordinate design, development, testing and delivery."
+    },
+    "items": ["User Journeys", "Delivery Coordination", "Workflow Testing", "Documentation"]
+  },
+  {
+    "id": "erp-workflows",
+    "icon": "▤",
+    "name": {
+      "ar": "العمليات وأنظمة ERP",
+      "en": "Business Processes & ERP"
+    },
+    "description": {
+      "ar": "نمذجة الإجراءات وتوثيق تدفق العمل والتخطيط لتكامل العمليات.",
+      "en": "Model processes, document workflows and plan operational integration."
+    },
+    "items": ["ERP Analysis", "BPMN", "Odoo Case Study", "Process Documentation"]
+  },
+  {
+    "id": "api-integration",
+    "icon": "⇄",
+    "name": {
+      "ar": "تكامل الأنظمة",
+      "en": "Systems Integration"
+    },
+    "description": {
+      "ar": "ربط التطبيقات ومصادر الإدخال وخدمات الذكاء الاصطناعي في سير عمل واحد.",
+      "en": "Connect applications, input sources and AI services into a workflow."
+    },
+    "items": ["API Integration", "Workflow Automation", "Telegram Bot API", "Notion"]
   }
 ]

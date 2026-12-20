@@ -43,7 +43,7 @@ function featuredWorkVisual(work, path) {
 async function renderCareerPathDetail() {
   renderShell("career-paths");
   try {
-    const { careerPaths, skills, certificates } = await loadPortfolioData(["careerPaths", "skills", "certificates"]);
+    const { careerPaths, skills, certificates, projects } = await loadPortfolioData(["careerPaths", "skills", "certificates", "projects"]);
     const id = getQueryParam("id");
     const path = findById(careerPaths, id);
     const root = document.querySelector("[data-career-path-detail]");
@@ -56,6 +56,7 @@ async function renderCareerPathDetail() {
     const relatedCertificates = (path.certificates || [])
       .map((certId) => findById(certificates, certId))
       .filter((certificate) => certificate && certificate.image);
+    const relatedProjects = (path.projects || []).map((id) => findById(projects, id)).filter(Boolean);
     const directWorks = (path.directWorks || []).filter((work) => work.image);
     const featuredWorks = (path.featuredWorks || []).filter((work) => work.image);
 
@@ -88,12 +89,17 @@ async function renderCareerPathDetail() {
         </div>
       </section>` : ""}
 
-      <section class="path-section">
+      ${relatedProjects.length ? `<section class="path-section">
+        <h2 class="dslbl">${pageTitle("مشاريع مرتبطة", "Related Projects")}</h2>
+        <div class="list-grid">${relatedProjects.map((project) => projectCard(project, skills)).join("")}</div>
+      </section>` : ""}
+
+      ${directWorks.length ? `<section class="path-section">
         <div class="dslbl">${pageTitle("أعمال مباشرة", "Direct Work")}</div>
         <div class="visual-grid">
           ${directWorks.map((work) => directWorkVisual(work, path)).join("")}
         </div>
-      </section>`;
+      </section>` : ""}`;
     setupImageViewer();
   } catch (error) {
     showError("[data-career-path-detail]", pageTitle("تعذر تحميل تفاصيل المسار.", "Could not load path details."));
